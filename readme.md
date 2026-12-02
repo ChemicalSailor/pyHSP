@@ -11,6 +11,8 @@ HSP has traditionally been applied to polymers, but has been successfully applie
 ## About pyHSP
 The fit and predict method of HSP aligns with machine learning, specifically classification. pyHSP implements a scikit-learn compatible API for fitting solubility spheres. pyHSP has been developed to introduce an alternative fitting strategy and (in the future) provide support for improvements proposed by [Louwerse et al.](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cphc.201700408)
 
+The focus of pyHSP is to implement fitting routines. No data is provided, save for minimal examples, and users are expected to source their own solubility parameter data. This may be revised in future versions if and when data is contributed to the repository.
+
 ### Roadmap
 - [x] Sphere fitting using classic Hansen distance
 - [ ] Support for donor/acceptor split hydrogen bonding term
