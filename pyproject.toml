@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling", "hatch-vcs"]
 build-backend = "hatchling.build"
 
 [project]
@@ -35,7 +35,9 @@ Issues = "https://github.com/ChemicalSailor/pyHSP/issues"
 Source = "https://github.com/ChemicalSailor/pyHSP"
 
 [tool.hatch.version]
-path = "src/pyhsp/__init__.py"
+source = "vcs"
+version-file = "src/pyHSP/_version.py"
+fallback-version = "0.0.0"
 
 [tool.hatch.envs.default]
 dependencies = [
