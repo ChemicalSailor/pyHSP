@@ -61,7 +61,7 @@ See [Introduction.ipynb](examples/Introduction.ipynb) for a more detailed introd
 ## Comparison with HSPiP
 [HSPiP](https://www.hansen-solubility.com/) is commercially available software for working with Hansen Solubility Parameters; aside from fitting there are a host of other useful features. pyHSP is not associated with HSPiP in any way.
 
-pyHSP has been validated against HSPiP using the Polymer88 dataset shipped with HSPiP, achieving broadly the same fitted sphere coefficients and classification scores; HSPiP achieved an average F1 classification score of _ and pyHSP achieved an average score of _:
+pyHSP has been validated against HSPiP using the Polymer88 dataset shipped with HSPiP, achieving broadly the same fitted sphere coefficients and classification scores; HSPiP achieved an average F1 classification score of 0.876 and pyHSP achieved an average score of 0.863:
 ![Fitting results from HSPiP and pyHSP for dispersion, polar, hydrogen bonding solubility parameters and sphere radius and F1 classification metric](hspip_comparison.png)
 
 
