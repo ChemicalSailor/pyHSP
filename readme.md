@@ -23,7 +23,11 @@ The focus of pyHSP is to implement fitting routines. No data is provided, save f
 This software is licensed under the MIT license.
 
 ## Installation
-Eager beavers can check out the repository.
+
+pyHSP can be installed from PyPI:
+```
+pip install pyhsp
+```
 
 ## Usage
 The main entry point is the `ClassicSphere` class, which is a scikit-learn classifier:
