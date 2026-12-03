@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 
 from importlib import metadata
-from .sphere import ClassicSphere, BatchedEstimator
 
 try:
     __version__ = metadata.version("pyHSP")

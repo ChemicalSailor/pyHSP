@@ -28,7 +28,7 @@ Eager beavers can check out the repository.
 ## Usage
 The main entry point is the `ClassicSphere` class, which is a scikit-learn classifier:
 ```
-from pyHSP import ClassicSphere
+from pyHSP.sphere import ClassicSphere
 
 X = ...  # a 2D array-like of trial solvent HSPs, ordered dD, dP, dH
 y = ... # solubility scores for each trial solvent; 1 = soluble, 0 = insoluble
